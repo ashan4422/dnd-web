@@ -37,5 +37,6 @@
   - Enquiries: public create with consent, honeypot and rate limit; saved, then emailed through a Microsoft Graph adapter (skipped and logged when M365 is not configured); WhatsApp link helper.
   - Bulk import/export enabled for products, categories and brands.
   - **Verified here:** lint and type check clean; 24 unit tests and 16 database tests pass; 5 browser tests pass (admin login, editor limits, slug generation, enquiry API); production build succeeds. Screenshots in `docs/screenshots/`.
-  - **Not verified yet:** real email delivery through M365 (needs the app registration); a real CSV/Excel import (needs product data); `docker compose` (Docker is not running in this environment, PostgreSQL was run directly); the CI workflow's first run.
+  - **Not verified yet:** real email delivery through M365 (needs the app registration); a real CSV/Excel import (needs product data); `docker compose` (Docker is not running in this environment, PostgreSQL was run directly).
+  - The GitHub Actions CI run for this commit passed (lint, type check, tests, build, browser tests).
 - **Next:** MD picks a design direction (Gate B) → Step 4 front end.
