@@ -7,6 +7,7 @@ _Each fact was checked against a source on the date shown. Re-check before relyi
 |---|---|---|---|
 | payload / @payloadcms/* | 3.92.1 | **3.94.2** | v4 is beta (4.0.0-beta.12), so we stay on v3 |
 | next | 16.4.3 | **16.5.1** | `@payloadcms/next@3.94.2` peer: `>=16.4.5 <17` |
+| next (pinned in this repo) | n/a | **16.4.6** | The version the Payload 3.94.2 template ships with |
 | Node.js (this environment) | n/a | 22.x | Use Node 22 LTS in Docker |
 
 Official Payload plugins used: `plugin-seo`, `plugin-redirects`, `plugin-form-builder`, `plugin-search`, `plugin-nested-docs`, `plugin-import-export` (CSV/JSON bulk import/export). `plugin-ecommerce` exists for the future shop phase (it was described as beta in 2026 reviews).

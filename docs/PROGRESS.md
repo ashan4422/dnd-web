@@ -29,3 +29,13 @@
 - Step 2 (design) done up to the approval gate: published the **D&D Lanka Design System** and the **Website Concepts** canvas in Claude Design with three directions (Precision Light, Engineered Dark, Heritage Bold). Sources saved under `design/`. Details and links in DESIGN.md.
 - Deviation from the plan: phone-width views are shown for the three home pages only; the category, part and branch pages share one layout themed per direction. They will be refined after the direction is chosen.
 - **Waiting on the MD:** pick a direction (Gate B, QUESTIONS D5).
+- Step 3 (scaffold and back end) done:
+  - Next.js 16.4.6 + Payload 3.94.2 + PostgreSQL app scaffolded; localisation on (`en`).
+  - Content model built: Products, Categories (nested), Brands, Industries, Pages, Knowledge articles and categories, Media, Branches, Enquiries, Users; globals Site settings, Header, Footer.
+  - Roles: admin and editor. The first account becomes admin; editors cannot manage users, settings or redirects.
+  - SEO plumbing: SEO fields on every public collection, redirects with automatic 301 on address change, search index, product quality gate (`Ready for Google`).
+  - Enquiries: public create with consent, honeypot and rate limit; saved, then emailed through a Microsoft Graph adapter (skipped and logged when M365 is not configured); WhatsApp link helper.
+  - Bulk import/export enabled for products, categories and brands.
+  - **Verified here:** lint and type check clean; 24 unit tests and 16 database tests pass; 5 browser tests pass (admin login, editor limits, slug generation, enquiry API); production build succeeds. Screenshots in `docs/screenshots/`.
+  - **Not verified yet:** real email delivery through M365 (needs the app registration); a real CSV/Excel import (needs product data); `docker compose` (Docker is not running in this environment, PostgreSQL was run directly); the CI workflow's first run.
+- **Next:** MD picks a design direction (Gate B) → Step 4 front end.

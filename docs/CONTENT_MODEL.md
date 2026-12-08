@@ -70,8 +70,8 @@ Non-indexable parts still render (so customers can use them) but get `noindex` a
 ### PostCategories
 `title` 🌐, `slug`.
 
-### Enquiries (form-builder submissions + custom fields)
-`name`, `company`, `phone`, `email`, `message`, `product` → Products, `branch` → Branches, `sourceUrl`, `consent` (bool, required), `status` (new / in-progress / closed), `emailSent` (bool), `createdAt`. Readable by admin and editor only. Retention: auto-purged after 24 months (PDPA; adjustable).
+### Enquiries (purpose-built collection)
+`name`, `company`, `phone`, `email`, `partNumber`, `message`, `product` → Products, `branch` → Branches, `sourceUrl`, `consent` (bool, required), `status` (new / in-progress / closed), `emailSent` (bool), `createdAt`. Readable by admin and editor only. Public visitors can create but never read. A hidden honeypot field and a rate limit (5 per 10 minutes per IP) reduce spam. Retention: purge after 24 months (PDPA; adjustable; job still to be added).
 
 ### Redirects (plugin, admin only) · Search (plugin, auto-synced from Products, Posts, Categories, Brands)
 

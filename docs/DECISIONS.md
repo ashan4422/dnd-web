@@ -30,4 +30,7 @@
 | 2026-12-08 | Fonts self-hosted via next/font; Noto Sans Sinhala/Tamil as future script fallbacks | DESIGN_RESEARCH.md §5 | Final (exact Latin font chosen at Gate B) |
 | 2026-12-08 | Draft fonts: Archivo (headings), IBM Plex Sans (text), IBM Plex Mono (part numbers) | Free, engineering character (Timken uses IBM Plex), pair with Noto Sinhala/Tamil; avoids the overused Inter | **Proposed: confirmed at Gate B** |
 | 2026-12-08 | Concept inner pages share one themed layout; phone views for home pages only | Keeps the comparison focused on what differs; refine after the direction is chosen | Final |
-
+| 2026-12-08 | Enquiries are a purpose-built collection, **not** the form-builder plugin | Typed fields, links to product and branch, status workflow, consent rule and privacy access are simpler and safer this way. The plugin can be added later for other forms | Final (deviation from BUILD_PLAN) |
+| 2026-12-08 | Next.js pinned to **16.4.6** (not 16.5.1) | It is the version the Payload 3.94.2 template ships and tests against | Final |
+| 2026-12-08 | Production Dockerfile, migrations and backups deferred to Step 5 | Local dev uses `docker compose` for PostgreSQL only; the template Dockerfile was removed because it was not yet correct for this project | Final |
+| 2026-12-08 | Slug (and product title) are optional in the form and filled automatically | A required-but-empty slug blocked saving in the admin form | Final |
