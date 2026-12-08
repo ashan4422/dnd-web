@@ -7,6 +7,12 @@ rebuilt from scratch (the vendor's WordPress site is not being kept).
 
 | File | Purpose |
 |---|---|
+| [CLAUDE.md](CLAUDE.md) | Standing working rules for Claude Code sessions |
+| [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) | Approved build plan |
+| [docs/DESIGN_RESEARCH.md](docs/DESIGN_RESEARCH.md) | Design awards, reference sites, colour, fonts |
+| [docs/TECH_RESEARCH.md](docs/TECH_RESEARCH.md) | Verified technical facts |
+| [docs/SITEMAP.md](docs/SITEMAP.md) | Site structure and URLs |
+| [docs/CONTENT_MODEL.md](docs/CONTENT_MODEL.md) | Admin-panel content model |
 | [docs/COMPANY_PROFILE.md](docs/COMPANY_PROFILE.md) | Everything researched about the company, with sources and conflicting data flagged |
 | [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) | Draft requirements — to be confirmed with the MD |
 | [docs/QUESTIONS.md](docs/QUESTIONS.md) | Open questions for the MD, and answers once received |

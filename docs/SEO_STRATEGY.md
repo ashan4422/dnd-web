@@ -1,4 +1,4 @@
-# SEO Strategy (draft)
+# SEO Strategy (v1.0, 2026-12-08)
 
 The website's main job is search ranking. This file collects the SEO plan; it will grow as work progresses.
 
@@ -41,3 +41,24 @@ Server-rendered pages, sitemap, robots.txt, canonical tags, structured data (Org
 
 ## 7. Measure
 Google Search Console + Google Analytics 4 (or a privacy-friendly alternative), set up before launch; monthly ranking report.
+
+## 8. Part-page quality gate (protects against Google's "scaled content abuse" policy)
+Thousands of near-empty part pages could be treated as spam. Each part page is indexable only when it has real data: category, brand(s), dimensions (where relevant), ≥ 3 specs or a ≥ 40-word description, and an image. Others are `noindex` and left out of the sitemap until completed. Details: CONTENT_MODEL.md.
+
+## 9. Structured data plan
+| Page | Schema |
+|---|---|
+| All pages | Organization (logo, sameAs socials), WebSite + SearchAction |
+| Branch | LocalBusiness (Store) with address, geo, openingHours, telephone, sameAs → its Google Business Profile |
+| Part | Product (name, sku/mpn, brand, image, additionalProperty for specs) + BreadcrumbList. Without prices Google won't show product rich snippets (needs offers/reviews), but the data still helps understanding |
+| Knowledge post | Article (+ FAQPage when there are FAQs) |
+| Category / brand / industry | CollectionPage + BreadcrumbList |
+
+## 10. Search Console & analytics
+The MD wasn't sure about Search Console. It is a **free Google tool** that shows which searches bring people to the site, indexing errors and the sitemap status. Plan: before launch, create a Domain property for dndlanka.com owned by the MD's Google account, verify via a DNS TXT record (doesn't affect M365 email), and submit the sitemap. Also GA4 (or a privacy-friendly alternative) once PDPA guidance on cookies is clear. Step-by-step guide: `docs/SEARCH_CONSOLE_SETUP.md` (to be written in Step 5).
+
+## 11. Competitors to watch
+TAD Enterprise (tad.lk), Bearings.lk (online store), NTN Bearing LVS. Track rankings for shared keywords monthly after launch.
+
+## 12. Knowledge section ideas (SEO content)
+How to read a bearing number · How to measure an oil seal · Oil seal types (TC/SC/TB…) · O-ring materials (NBR vs FKM vs EPDM) · Signs of bearing failure · Grease selection · Bearing maintenance for rice mills / tea factories (local industries) · How to spot counterfeit bearings.

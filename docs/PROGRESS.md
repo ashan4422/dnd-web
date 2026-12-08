@@ -15,3 +15,14 @@
 - **Next:** MD answers round-2 (most important: R1 server type, R2 stack approval, R3 `.wpress` role, R4 catalogue depth), then SITEMAP.md and CONTENT_MODEL.md.
 - Round-2 partial answers: VPS hosting ✅, `.wpress` = quick reference only ✅, a page per part number ✅. Framework: MD asked for a plain-language explanation, now added to TECH_STACK.md.
 - **Next:** MD approves the framework (R2) and answers R5–R13; MD sends the `.wpress` file.
+
+## 2026-11 (MD answers)
+- MD answered R2–R13: Next.js + Payload approved; admin + editor roles; keep domain + redirects; English first, languages later; blog + all SEO; enquiries to email + WhatsApp + admin; GBPs exist, Search Console unsure; email on M365; may copy existing text; design to be based on award research.
+- MD set standing rules: research deeply, plan before acting, use Claude Design, record everything in .md files.
+
+## 2026-12-08
+- Planning research done in plan mode: credibility of design awards; award-winning industrial sites (fonts/colours measured in a headless browser); colour contrast maths; Google Fonts script coverage; Payload localisation; Google scaled-content and product-schema rules; M365 SMTP AUTH retirement; Sri Lanka PDPA dates; competitors.
+- **Build plan approved by the MD** → BUILD_PLAN.md.
+- Step 1 (documentation) done: added CLAUDE.md, DESIGN_RESEARCH.md, TECH_RESEARCH.md, SITEMAP.md, CONTENT_MODEL.md, BUILD_PLAN.md; updated QUESTIONS (R2–R13 answered, round 3 open items D1–D8), DECISIONS, REQUIREMENTS v1.0, SEO_STRATEGY v1.0, TECH_STACK (pinned versions), PLAN.
+- Versions re-checked: Payload 3.94.2, Next 16.5.1.
+- **Next:** Step 2 (Claude Design concepts), then Step 3 (scaffold and back end).

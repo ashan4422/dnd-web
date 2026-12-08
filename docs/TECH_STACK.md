@@ -1,6 +1,6 @@
 # Technology Stack: Options & Recommendation
 
-Status: **Recommendation.** Hosting confirmed as a **VPS** (R1). Waiting for MD approval of the framework (R2). 2026-10-31.
+Status: **Approved by the MD (R2)**. Hosting: VPS (R1).
 
 ## What the stack must do
 1. Be excellent for SEO (server-rendered/static pages, full control of meta tags, schema and URLs).
@@ -37,7 +37,8 @@ Status: **Recommendation.** Hosting confirmed as a **VPS** (R1). Waiting for MD 
 - PostgreSQL 16+; media stored on local disk or S3-compatible storage
 - Docker Compose for local development and production
 - GitHub Actions: lint, typecheck, tests, Lighthouse CI on every PR
-- Versions pinned at setup, after checking the npm and GitHub release pages
+- Versions pinned at setup, after checking the npm and GitHub release pages.
+  **Pinned 2026-12-08:** payload + @payloadcms/* `3.94.2`, next `16.5.1`, Node 22, PostgreSQL 16. See TECH_RESEARCH.md.
 
 ---
 

@@ -1,6 +1,6 @@
 # Requirements
 
-Status: **v0.2, 2026-10-31.** Updated with the MD's round-1 answers. Items still waiting on the round-2 questions in [QUESTIONS.md](QUESTIONS.md) are marked *Pending*.
+Status: **v1.0, 2026-12-08.** Confirmed with the MD (rounds 1–2). Open details are listed in [QUESTIONS.md](QUESTIONS.md) round 3.
 
 ## Confirmed direction
 - **Rebuild from scratch** on a modern framework that is easy to change with Claude Code. The vendor's WordPress site is not being kept.
@@ -25,14 +25,15 @@ Status: **v0.2, 2026-10-31.** Updated with the MD's round-1 answers. Items still
 | F2 | Admin panel where staff add and edit pages, products, categories, brands, industries, branches, images and SEO fields without a developer | **Confirmed** |
 | F3 | Product catalogue: category → sub-category → **one page per part number**, with brand, specs and size tables | **Confirmed** (R4) |
 | F3a | Bulk import/update of products from Excel/CSV (and later the ERP) | **Confirmed** (R4) |
-| F4 | Search by keyword, part number or dimensions (ID × OD × width) | Proposed |
-| F5 | Enquiry / request-a-quote form + WhatsApp click-to-chat per branch | Proposed; routing *Pending R9* |
-| F6 | One page per branch: map, phone, WhatsApp, hours | Proposed |
-| F7 | One page per brand and per industry (SEO landing pages) | Proposed |
-| F8 | Blog / knowledge base | *Pending R8* |
-| F9 | Downloadable catalogues (PDF) | Proposed |
-| F10 | Redirect manager in the admin panel; 301 redirects from old Joomla URLs | Proposed; *Pending R6* |
-| F11 | Multi-language-ready content model (English first; Sinhala/Tamil later) | Proposed; *Pending R7* |
+| F4 | Search by keyword, part number, cross-reference number or dimensions (ID × OD × width) | Confirmed |
+| F5 | Enquiry / request-a-quote form → saved in admin + emailed (M365 via Graph) + WhatsApp click-to-chat per branch | **Confirmed** (R9) |
+| F6 | One page per branch: map, phone, WhatsApp, hours, link to Google Business Profile | Confirmed |
+| F7 | One page per brand and per industry (SEO landing pages) | Confirmed |
+| F8 | Knowledge section (blog/guides with FAQ schema) | **Confirmed** (R8) |
+| F9 | Downloadable catalogues/datasheets (PDF) | Confirmed |
+| F10 | Redirect manager in the admin panel; 301 redirects from old Joomla URLs | **Confirmed** (R6) |
+| F11 | Multi-language-ready content model (English first; Sinhala/Tamil later) | **Confirmed** (R7) |
+| F13 | Starter content copied from the current dndlanka.com (R12) | Confirmed |
 | F12 | E-shop (cart, checkout, payments, stock) | **Future**. Keep the product model compatible |
 
 ## SEO requirements (core of the project; see [SEO_STRATEGY.md](SEO_STRATEGY.md))
@@ -48,4 +49,6 @@ Status: **v0.2, 2026-10-31.** Updated with the MD's round-1 answers. Items still
 - Mobile-first and fast on Sri Lankan mobile networks.
 - Current, supported software only. Automated backups, HTTPS, security headers.
 - The whole site (content model included) is defined in code in this repo, so Claude Code can change it safely.
-- Admin roles and permissions (*Pending R5*).
+- Admin roles: **admin** and **editor** (R5).
+- Privacy: Sri Lanka PDPA compliance for enquiry data (notice, consent, retention), from 1 Jan 2027.
+- Email: M365 via Microsoft Graph; DNS cutover must not affect M365 records.

@@ -42,15 +42,28 @@ Status legend: ❓ open · ✅ answered · 🟡 partly answered · ⏳ you'll pr
 # Round 2: questions for the planning phase (asked 2026-10-31)
 
 R1. ✅ **(2026-10-31) VPS / cloud server.** — **Server type** for self-hosting: a VPS or cloud server that can run Node.js + PostgreSQL, or shared cPanel/PHP hosting only? **This decides the framework** (see TECH_STACK.md).
-R2. 🟡 **(2026-10-31) MD asked for a plainer explanation first** (added to TECH_STACK.md). — Do you approve the recommended stack (**Next.js + Payload CMS + PostgreSQL**)?
+R2. ✅ **(2026-11) Yes: Next.js + Payload CMS + PostgreSQL.** — Do you approve the recommended stack (**Next.js + Payload CMS + PostgreSQL**)?
 R3. ✅ **(2026-10-31) Quick reference only.** Unpack safely and salvage useful structure, images and text. No full audit. — What to do with the vendor's `.wpress` file now that we are rebuilding: use it as a quick reference (structure, images, anything worth keeping), or skip it?
 R4. ✅ **(2026-10-31) A page per part number.** Bulk import from Excel/ERP needed. Item count at launch still open. — How detailed should the catalogue be? Separate SEO pages per part number (e.g. "6205-2RS bearing") or category/brand pages only? Roughly how many items at launch?
-R5. ❓ Who will use the admin panel (how many people, which roles: admin / editor / branch staff)?
-R6. ❓ Keep the domain **dndlanka.com** and redirect the old Joomla URLs (`/index.php/...`) so existing Google rankings carry over?
-R7. ❓ Build multi-language support in from day one (English first; Sinhala/Tamil can be added later without a rebuild)?
-R8. ❓ Add a blog/knowledge section (guides, maintenance tips, news) for SEO?
-R9. ❓ Where should enquiries go: email, WhatsApp per branch, stored in the admin panel, or all three?
-R10. ❓ Do you have Google Business Profiles for each branch, Google Search Console and Google Analytics? Who owns the logins?
-R11. ❓ Who hosts the company email today? DNS changes at launch must not break it.
-R12. ❓ May I copy the existing text from the current Joomla site (about, vision/mission, product descriptions) as starter content to edit later?
-R13. ❓ Design direction: any reference websites you like? Keep the current logo and colours, or rebrand?
+R5. ✅ **(2026-11) Admin and editors for now.** — Who will use the admin panel (how many people, which roles: admin / editor / branch staff)?
+R6. ✅ **(2026-11) Yes, keep dndlanka.com and redirect old URLs.** — Keep the domain **dndlanka.com** and redirect the old Joomla URLs (`/index.php/...`) so existing Google rankings carry over?
+R7. ✅ **(2026-11) English only to start; other languages must be easy to add later.** →  Localisation enabled from day one with `en` only. — Build multi-language support in from day one (English first; Sinhala/Tamil can be added later without a rebuild)?
+R8. ✅ **(2026-11) Yes, add a blog, plus anything else that improves SEO.** — Add a blog/knowledge section (guides, maintenance tips, news) for SEO?
+R9. ✅ **(2026-11) All three: email, WhatsApp and the admin panel.** — Where should enquiries go: email, WhatsApp per branch, stored in the admin panel, or all three?
+R10. 🟡 **(2026-11) Google Business Profiles: yes. Search Console: not sure.** → We will set up Search Console (guide in SEARCH_CONSOLE_SETUP.md, written before launch). — Do you have Google Business Profiles for each branch, Google Search Console and Google Analytics? Who owns the logins?
+R11. ✅ **(2026-11) Email is on Microsoft 365.** → The site sends via Microsoft Graph; M365 DNS records stay untouched. — Who hosts the company email today? DNS changes at launch must not break it.
+R12. ✅ **(2026-11) Yes, copy existing text.** — May I copy the existing text from the current Joomla site (about, vision/mission, product descriptions) as starter content to edit later?
+R13. ✅ **(2026-11) Research credible web design awards, study award-winning sites in our industry, and derive design, colour, colour theory and fonts from them.** → See DESIGN_RESEARCH.md. — Design direction: any reference websites you like? Keep the current logo and colours, or rebrand?
+
+---
+
+# Round 3: open items (2026-12-08)
+
+D1. ⏳ Confirmed company facts: correct NAP (name, address, phone) for all 5 branches, founding year, official enquiry email, which brands you are officially authorised for. **Needed before launch.**
+D2. ⏳ Vector logo (SVG/AI/EPS) and brand assets. The only logo online is an 89×91 px JPG. **Needed before the front end is finalised.**
+D3. ⏳ Product data export (Excel/ERP): part numbers, brands, dimensions, categories. **Needed for catalogue content.**
+D4. ⏳ The vendor's `.wpress` file.
+D5. ❓ Design direction: pick one (or a mix) of the 3 concepts in the Claude Design canvas (see DESIGN.md). **Gate B: the front end waits on this.**
+D6. ❓ Part pages: one page per *part designation* (e.g. "6205-2RS") listing every brand you stock, rather than one page per brand + part. Recommended (avoids near-duplicate pages). OK?
+D7. ❓ Which M365 mailbox should receive web enquiries (e.g. sales@ / info@)? Who in your IT can create an Entra ID app registration (needed so the site can send mail securely)?
+D8. ❓ WhatsApp numbers per branch (must be WhatsApp-enabled).
