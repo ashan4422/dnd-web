@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Category page body</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4E89}a:hover{color:#0B2A4A}
+select{font:400 16px/24px 'IBM Plex Sans',system-ui,sans-serif;min-height:44px;box-sizing:border-box;padding:8px 12px;border:1px solid #7D8B9A;border-radius:4px;color:#0E1A26;background:#FFFFFF;width:100%}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid #E6E9ED;white-space:nowrap}
+</style>
+</helmet>
+<main style="container-type: inline-size; background: {{t.ground}}; color: #0E1A26; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; line-height: 26px">
+<div style="background: {{t.bandBg}}; color: {{t.bandFg}}">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; line-height: 20px; color: {{t.bandMuted}}">Products / Bearings / Deep groove ball bearings</nav>
+<h1 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: clamp(30px, 3.6cqw, 44px); line-height: 1.1; letter-spacing: -0.015em">Deep groove ball bearings</h1>
+<p style="margin: 0; max-width: 720px; color: {{t.bandMuted}}">The most widely used bearing type, for electric motors, pumps, gearboxes, motorcycles and farm machinery. We stock open, shielded (ZZ) and sealed (2RS) versions from 10 mm bore upwards.</p>
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 56px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<form style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; padding: 16px; background: {{t.card}}; border: 1px solid #E6E9ED; border-radius: 4px">
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px"><label for="f1" style="font-size: 13px; line-height: 16px; font-weight: 500">Bore (d)</label><select id="f1"><option>Any size</option><option>25 mm</option></select></div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px"><label for="f2" style="font-size: 13px; line-height: 16px; font-weight: 500">Closure</label><select id="f2"><option>Sealed, 2RS</option><option>Shielded, ZZ</option><option>Open</option></select></div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 8px"><label for="f3" style="font-size: 13px; line-height: 16px; font-weight: 500">Brand</label><select id="f3"><option>All brands</option><option>SKF</option><option>NSK</option></select></div>
+<span style="font-size: 14px; line-height: 44px; color: #5B6B7C">Showing 9 sample parts</span>
+</form>
+<div style="overflow-x: auto; background: {{t.card}}; border: 1px solid #E6E9ED; border-radius: 4px">
+<table style="border-collapse: collapse; width: 100%; font-size: 15px; line-height: 20px">
+<thead><tr style="background: #F5F6F8; color: #5B6B7C; font-size: 13px; line-height: 16px"><th scope="col">Part number</th><th scope="col">d (mm)</th><th scope="col">D (mm)</th><th scope="col">B (mm)</th><th scope="col">Brands stocked</th><th scope="col"><span style="position: absolute; left: -9999px">Action</span></th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="9">
+<tr>
+<td><a href="{{part}}" style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 16px; color: #0B2A4A">{{r.pn}}</a></td>
+<td style="font-family: 'IBM Plex Mono', monospace; font-weight: 500">{{r.d}}</td>
+<td style="font-family: 'IBM Plex Mono', monospace; font-weight: 500">{{r.D}}</td>
+<td style="font-family: 'IBM Plex Mono', monospace; font-weight: 500">{{r.B}}</td>
+<td style="font-size: 14px">{{r.brands}}</td>
+<td style="text-align: right"><a href="{{part}}" style="font-weight: 600; color: #C8102E">Enquire</a></td>
+</tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 48px">
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: 20px; line-height: 26px; color: #0B2A4A">What do 2RS and ZZ mean?</h2>
+<p style="margin: 0">2RS bearings have a rubber seal on both sides and keep out water and dust. ZZ bearings have metal shields, which run cooler at high speed but seal less tightly.</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0">
+<h2 style="margin: 0 0 8px; font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: 20px; line-height: 26px; color: #0B2A4A">Not sure of the number?</h2>
+<p style="margin: 0">Measure the bore, the outside diameter and the width in millimetres, or bring the old bearing to any branch. <a href="{{part}}">Send us the sizes</a>.</p>
+</div>
+</div>
+</div>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark","heritage"],"default":"light"},"prefix":{"editor":null,"default":"Light"},"$preview":{"width":1360,"height":1060}}'>
+class Component extends DCLogic {
+renderVals() {
+const T = {
+light: { bandBg: '#F5F6F8', bandFg: '#0B2A4A', bandMuted: '#5B6B7C', ground: '#FFFFFF', card: '#FFFFFF', hw: 600 },
+dark: { bandBg: '#0B2A4A', bandFg: '#FFFFFF', bandMuted: '#C9D3DE', ground: '#F5F6F8', card: '#FFFFFF', hw: 400 },
+heritage: { bandBg: '#C8102E', bandFg: '#FFFFFF', bandMuted: '#FFFFFF', ground: '#F7F4EF', card: '#FFFFFF', hw: 700 }
+};
+const b = 'SKF, NSK, Koyo, Nachi';
+return {
+t: T[this.props.theme] ?? T.light,
+part: (this.props.prefix ?? 'Light') + 'Part.dc.html',
+rows: [
+{ pn: '6200-2RS', d: 10, D: 30, B: 9, brands: b },
+{ pn: '6201-2RS', d: 12, D: 32, B: 10, brands: b },
+{ pn: '6202-2RS', d: 15, D: 35, B: 11, brands: b },
+{ pn: '6203-2RS', d: 17, D: 40, B: 12, brands: b },
+{ pn: '6204-2RS', d: 20, D: 47, B: 14, brands: b },
+{ pn: '6205-2RS', d: 25, D: 52, B: 15, brands: b },
+{ pn: '6206-2RS', d: 30, D: 62, B: 16, brands: b },
+{ pn: '6207-2RS', d: 35, D: 72, B: 17, brands: b },
+{ pn: '6208-2RS', d: 40, D: 80, B: 18, brands: b }
+]
+};
+}
+}
+</script>
+</body>
+</html>

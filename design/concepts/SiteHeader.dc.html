@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site header</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<header style="background: {{t.bg}}; color: {{t.fg}}; border-bottom: 1px solid {{t.line}}; font-family: 'IBM Plex Sans', system-ui, sans-serif">
+<sc-if value="{{t.topbar}}" hint-placeholder-val="{{ false }}">
+<div style="background: #0B2A4A; color: #FFFFFF; font-size: 14px; line-height: 20px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 8px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 4px 24px; justify-content: space-between">
+<span>Five branches: Colombo, Kandy, Kurunegala, Negombo and Anuradhapura</span>
+<a href="tel:+94114758888" style="color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-weight: 500; text-decoration: none">+94 11 475 8888</a>
+</div>
+</div>
+</sc-if>
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 32px">
+<a href="{{home}}" style="font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: 24px; line-height: 44px; letter-spacing: -0.02em; color: {{t.fg}}; text-decoration: none">D&amp;D Lanka</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 24px; flex-grow: 1; font-size: 15px; line-height: 44px; font-weight: 500">
+<a href="{{cat}}" style="color: {{t.fg}}; text-decoration: none">Products</a>
+<a href="#" style="color: {{t.fg}}; text-decoration: none">Brands</a>
+<a href="#" style="color: {{t.fg}}; text-decoration: none">Industries</a>
+<a href="{{branch}}" style="color: {{t.fg}}; text-decoration: none">Branches</a>
+<a href="#" style="color: {{t.fg}}; text-decoration: none">Knowledge</a>
+<a href="#" style="color: {{t.fg}}; text-decoration: none">About</a>
+</nav>
+<a href="{{part}}" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 4px; background: #C8102E; color: #FFFFFF; font-size: 15px; font-weight: 600; text-decoration: none">Request a quote</a>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark","heritage"],"default":"light"},"prefix":{"editor":null,"default":"Light"},"home":{"editor":null,"default":"Main.dc.html"},"$preview":{"width":1360,"height":80}}'>
+class Component extends DCLogic {
+renderVals() {
+const T = {
+light: { bg: '#FFFFFF', fg: '#0B2A4A', line: '#E6E9ED', topbar: false },
+dark: { bg: '#071B30', fg: '#FFFFFF', line: '#1D3A5C', topbar: false },
+heritage: { bg: '#FFFFFF', fg: '#0B2A4A', line: '#E6E9ED', topbar: true }
+};
+const p = this.props.prefix ?? 'Light';
+return {
+t: T[this.props.theme] ?? T.light,
+home: this.props.home ?? 'Main.dc.html',
+cat: p + 'Category.dc.html',
+part: p + 'Part.dc.html',
+branch: p + 'Branch.dc.html'
+};
+}
+}
+</script>
+</body>
+</html>

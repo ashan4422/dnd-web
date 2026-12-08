@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Branch page body</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4E89}a:hover{color:#0B2A4A}
+</style>
+</helmet>
+<main style="container-type: inline-size; background: {{t.ground}}; color: #0E1A26; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; line-height: 26px">
+<div style="background: {{t.bandBg}}; color: {{t.bandFg}}">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; line-height: 20px; color: {{t.bandMuted}}">Branches / Kandy</nav>
+<h1 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: clamp(30px, 3.6cqw, 44px); line-height: 1.1; letter-spacing: -0.015em">Bearings and oil seals in Kandy</h1>
+<p style="margin: 0; max-width: 640px; color: {{t.bandMuted}}">D&amp;D Lanka's Kandy branch serves workshops, tea factories and vehicle owners across the Central Province.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="tel:+94773407052" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 4px; background: #FFFFFF; border: 1px solid #7D8B9A; color: #0B2A4A; font-weight: 600; font-size: 15px; text-decoration: none">Call the branch</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 4px; background: #0B2A4A; border: 1px solid #FFFFFF; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none">WhatsApp Kandy</a>
+</div>
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 56px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 24px 48px">
+<div style="flex: 1 1 320px; min-width: 0; background: {{t.card}}; border: 1px solid #E6E9ED; border-radius: 4px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<div><div style="font-size: 13px; line-height: 16px; font-weight: 500; color: #5B6B7C">Address</div><div>121 D.S. Senanayake Veediya, Kandy</div></div>
+<div><div style="font-size: 13px; line-height: 16px; font-weight: 500; color: #5B6B7C">Phone</div><a href="tel:+94773407052" style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 20px; line-height: 26px; color: #0B2A4A; text-decoration: none">+94 77 340 7052</a></div>
+<div><div style="font-size: 13px; line-height: 16px; font-weight: 500; color: #5B6B7C">Opening hours</div><div>[OPENING HOURS]</div></div>
+<div><div style="font-size: 13px; line-height: 16px; font-weight: 500; color: #5B6B7C">Email</div><div>[BRANCH EMAIL]</div></div>
+<a href="#" style="font-weight: 600">Get directions in Google Maps</a>
+</div>
+<div role="img" aria-label="Placeholder for a map of the Kandy branch" style="flex: 2 1 480px; min-width: 0; min-height: 320px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; box-sizing: border-box; background: #E6E9ED; border-radius: 8px; font-size: 14px; line-height: 20px; color: #0E1A26">Map of the Kandy branch (Google Maps on the live site)</div>
+</div>
+<div>
+<h2 style="margin: 0 0 12px; font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: 24px; line-height: 30px; color: #0B2A4A">What you can collect here</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="9">
+<a href="{{cat}}" style="padding: 8px 14px; border: 1px solid #7D8B9A; border-radius: 4px; background: {{t.card}}; font-weight: 600; font-size: 15px; line-height: 26px; color: #0B2A4A; text-decoration: none">{{c}}</a>
+</sc-for>
+</div>
+</div>
+<div>
+<h2 style="margin: 0 0 12px; font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: 24px; line-height: 30px; color: #0B2A4A">Other branches</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px">
+<sc-for list="{{others}}" as="o" hint-placeholder-count="4">
+<a href="#" style="display: flex; flex-direction: column; gap: 4px; padding: 16px; background: {{t.card}}; border: 1px solid #E6E9ED; border-radius: 4px; text-decoration: none; color: #0E1A26">
+<span style="font-family: Archivo, Arial, sans-serif; font-weight: {{t.hw}}; font-size: 20px; line-height: 26px; color: #0B2A4A">{{o.city}}</span>
+<span style="font-size: 14px; line-height: 20px">{{o.addr}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; line-height: 20px; color: #0B2A4A">{{o.tel}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</div>
+</main>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark","heritage"],"default":"light"},"prefix":{"editor":null,"default":"Light"},"$preview":{"width":1360,"height":960}}'>
+class Component extends DCLogic {
+renderVals() {
+const T = {
+light: { bandBg: '#F5F6F8', bandFg: '#0B2A4A', bandMuted: '#5B6B7C', ground: '#FFFFFF', card: '#FFFFFF', hw: 600 },
+dark: { bandBg: '#0B2A4A', bandFg: '#FFFFFF', bandMuted: '#C9D3DE', ground: '#F5F6F8', card: '#FFFFFF', hw: 400 },
+heritage: { bandBg: '#C8102E', bandFg: '#FFFFFF', bandMuted: '#FFFFFF', ground: '#F7F4EF', card: '#FFFFFF', hw: 700 }
+};
+return {
+t: T[this.props.theme] ?? T.light,
+cat: (this.props.prefix ?? 'Light') + 'Category.dc.html',
+cats: ['Bearings', 'Oil seals', 'Hydraulic seals', 'Mechanical seals', 'Valve seals', 'O-rings', 'Brake pads', 'Belts', 'Grease'],
+others: [
+{ city: 'Colombo', addr: 'No. 281, Panchikawatte Road, Colombo 10', tel: '+94 11 475 8888' },
+{ city: 'Kurunegala', addr: '[ADDRESS]', tel: '[PHONE]' },
+{ city: 'Negombo', addr: '342A Colombo Road, Negombo', tel: '+94 77 340 7054' },
+{ city: 'Anuradhapura', addr: '[ADDRESS]', tel: '[PHONE]' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

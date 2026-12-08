@@ -1,0 +1,248 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T09:30:00Z"
+ },
+ "title": "D&D Lanka Website Concepts",
+ "launch": {
+  "view": "canvas",
+  "page": "light"
+ },
+ "pages": [
+  {
+   "id": "light",
+   "name": "1 Precision Light"
+  },
+  {
+   "id": "dark",
+   "name": "2 Engineered Dark"
+  },
+  {
+   "id": "heritage",
+   "name": "3 Heritage Bold"
+  },
+  {
+   "id": "parts",
+   "name": "Shared parts"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1360,
+   "h": 2360,
+   "title": "Precision Light \u00b7 Home",
+   "page": "light",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "LightCategory.dc.html": {
+   "x": 1440,
+   "y": 0,
+   "w": 1360,
+   "h": 1430,
+   "title": "Precision Light \u00b7 Category",
+   "page": "light",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "LightPart.dc.html": {
+   "x": 2880,
+   "y": 0,
+   "w": 1360,
+   "h": 1690,
+   "title": "Precision Light \u00b7 Part page",
+   "page": "light",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "LightBranch.dc.html": {
+   "x": 4320,
+   "y": 0,
+   "w": 1360,
+   "h": 1330,
+   "title": "Precision Light \u00b7 Branch",
+   "page": "light",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "LightMobile.dc.html": {
+   "x": 5760,
+   "y": 0,
+   "w": 390,
+   "h": 5000,
+   "title": "Precision Light \u00b7 Home on a phone",
+   "page": "light"
+  },
+  "DarkHome.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1360,
+   "h": 2930,
+   "title": "Engineered Dark \u00b7 Home",
+   "page": "dark",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "DarkCategory.dc.html": {
+   "x": 1440,
+   "y": 0,
+   "w": 1360,
+   "h": 1430,
+   "title": "Engineered Dark \u00b7 Category",
+   "page": "dark",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "DarkPart.dc.html": {
+   "x": 2880,
+   "y": 0,
+   "w": 1360,
+   "h": 1690,
+   "title": "Engineered Dark \u00b7 Part page",
+   "page": "dark",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "DarkBranch.dc.html": {
+   "x": 4320,
+   "y": 0,
+   "w": 1360,
+   "h": 1330,
+   "title": "Engineered Dark \u00b7 Branch",
+   "page": "dark",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "DarkMobile.dc.html": {
+   "x": 5760,
+   "y": 0,
+   "w": 390,
+   "h": 5200,
+   "title": "Engineered Dark \u00b7 Home on a phone",
+   "page": "dark"
+  },
+  "HeritageHome.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1360,
+   "h": 2900,
+   "title": "Heritage Bold \u00b7 Home",
+   "page": "heritage",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HeritageCategory.dc.html": {
+   "x": 1440,
+   "y": 0,
+   "w": 1360,
+   "h": 1470,
+   "title": "Heritage Bold \u00b7 Category",
+   "page": "heritage",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HeritagePart.dc.html": {
+   "x": 2880,
+   "y": 0,
+   "w": 1360,
+   "h": 1730,
+   "title": "Heritage Bold \u00b7 Part page",
+   "page": "heritage",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HeritageBranch.dc.html": {
+   "x": 4320,
+   "y": 0,
+   "w": 1360,
+   "h": 1370,
+   "title": "Heritage Bold \u00b7 Branch",
+   "page": "heritage",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "HeritageMobile.dc.html": {
+   "x": 5760,
+   "y": 0,
+   "w": 390,
+   "h": 5400,
+   "title": "Heritage Bold \u00b7 Home on a phone",
+   "page": "heritage"
+  },
+  "SiteHeader.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1360,
+   "h": 80,
+   "title": "Site header",
+   "page": "parts"
+  },
+  "SiteFooter.dc.html": {
+   "x": 0,
+   "y": 200,
+   "w": 1360,
+   "h": 310,
+   "title": "Site footer",
+   "page": "parts"
+  },
+  "CategoryBody.dc.html": {
+   "x": 0,
+   "y": 630,
+   "w": 1360,
+   "h": 1060,
+   "title": "Category page body",
+   "page": "parts"
+  },
+  "PartBody.dc.html": {
+   "x": 1440,
+   "y": 630,
+   "w": 1360,
+   "h": 1310,
+   "title": "Part page body",
+   "page": "parts"
+  },
+  "BranchBody.dc.html": {
+   "x": 2880,
+   "y": 630,
+   "w": 1360,
+   "h": 960,
+   "title": "Branch page body",
+   "page": "parts"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "LightCategory.dc.html",
+  "LightPart.dc.html",
+  "LightBranch.dc.html",
+  "LightMobile.dc.html",
+  "DarkHome.dc.html",
+  "DarkCategory.dc.html",
+  "DarkPart.dc.html",
+  "DarkBranch.dc.html",
+  "DarkMobile.dc.html",
+  "HeritageHome.dc.html",
+  "HeritageCategory.dc.html",
+  "HeritagePart.dc.html",
+  "HeritageBranch.dc.html",
+  "HeritageMobile.dc.html",
+  "SiteHeader.dc.html",
+  "SiteFooter.dc.html",
+  "CategoryBody.dc.html",
+  "PartBody.dc.html",
+  "BranchBody.dc.html"
+ ],
+ "notes": {},
+ "designSystems": [
+  {
+   "title": "D&D Lanka Design System",
+   "namespace": "dnd",
+   "artifact": "https://claude.ai/artifact/VM8cvcYUrUBdVEGs63op8t",
+   "version": "1796710758-c437",
+   "copiedAt": "2026-12-08T09:30:00Z"
+  }
+ ]
+}

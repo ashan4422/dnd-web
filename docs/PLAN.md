@@ -16,9 +16,9 @@ Full approved plan: [BUILD_PLAN.md](BUILD_PLAN.md).
 - [x] Build plan approved (2026-12-08) → BUILD_PLAN.md
 
 ## Step 2: Design (Claude Design)
-- [ ] Design System artifact (colours, type, components)
-- [ ] Concepts canvas: 3 directions × Home / Category / Part / Branch, desktop + mobile
-- [ ] DESIGN.md
+- [x] Design System artifact (colours, type, components)
+- [x] Concepts canvas: 3 directions × Home / Category / Part / Branch on desktop, plus Home at phone width
+- [x] DESIGN.md
 - [ ] **Gate B: the MD picks a direction**
 
 ## Step 3: Scaffold & back end

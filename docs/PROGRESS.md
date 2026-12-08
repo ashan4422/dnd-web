@@ -26,3 +26,6 @@
 - Step 1 (documentation) done: added CLAUDE.md, DESIGN_RESEARCH.md, TECH_RESEARCH.md, SITEMAP.md, CONTENT_MODEL.md, BUILD_PLAN.md; updated QUESTIONS (R2–R13 answered, round 3 open items D1–D8), DECISIONS, REQUIREMENTS v1.0, SEO_STRATEGY v1.0, TECH_STACK (pinned versions), PLAN.
 - Versions re-checked: Payload 3.94.2, Next 16.5.1.
 - **Next:** Step 2 (Claude Design concepts), then Step 3 (scaffold and back end).
+- Step 2 (design) done up to the approval gate: published the **D&D Lanka Design System** and the **Website Concepts** canvas in Claude Design with three directions (Precision Light, Engineered Dark, Heritage Bold). Sources saved under `design/`. Details and links in DESIGN.md.
+- Deviation from the plan: phone-width views are shown for the three home pages only; the category, part and branch pages share one layout themed per direction. They will be refined after the direction is chosen.
+- **Waiting on the MD:** pick a direction (Gate B, QUESTIONS D5).

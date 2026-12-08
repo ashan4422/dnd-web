@@ -28,3 +28,6 @@
 | 2026-12-08 | Part-page **quality gate**: incomplete parts are `noindex` | Google scaled-content-abuse policy | Final |
 | 2026-12-08 | Enquiry form includes a PDPA privacy notice, consent checkbox and 24-month retention | Sri Lanka PDPA obligations start 1 Jan 2027 | Final (retention period adjustable) |
 | 2026-12-08 | Fonts self-hosted via next/font; Noto Sans Sinhala/Tamil as future script fallbacks | DESIGN_RESEARCH.md §5 | Final (exact Latin font chosen at Gate B) |
+| 2026-12-08 | Draft fonts: Archivo (headings), IBM Plex Sans (text), IBM Plex Mono (part numbers) | Free, engineering character (Timken uses IBM Plex), pair with Noto Sinhala/Tamil; avoids the overused Inter | **Proposed: confirmed at Gate B** |
+| 2026-12-08 | Concept inner pages share one themed layout; phone views for home pages only | Keeps the comparison focused on what differs; refine after the direction is chosen | Final |
+

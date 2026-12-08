@@ -1,0 +1,24 @@
+<!-- @dsCard group="Catalogue" height=190 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Part card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+ body{margin:0;padding:var(--space-6);background:var(--paper);color:var(--ink);font-family:var(--font-sans);display:flex;gap:var(--space-4);flex-wrap:wrap}
+ .card{display:grid;grid-template-columns:72px 1fr;gap:var(--space-4);width:320px;padding:var(--space-4);background:var(--white);border:1px solid var(--line);border-radius:var(--radius-md);text-decoration:none;color:inherit}
+ .card:hover{border-color:var(--control-line)}
+ .card:focus-visible{outline:2px solid var(--navy-700);outline-offset:2px}
+ .img{width:72px;height:72px;border-radius:var(--radius-sm);background:var(--paper)}
+ .img svg{display:block;width:72px;height:72px}
+ .ring{fill:none;stroke:var(--steel-600)}
+ .pn{font:500 20px/26px var(--font-mono);color:var(--navy-900);margin:0}
+ .nm{font:400 14px/20px var(--font-sans);margin:2px 0 var(--space-2)}
+ .dim{font:500 15px/20px var(--font-mono);color:var(--ink)}
+ .br{font:400 14px/20px var(--font-sans);color:var(--steel-600);margin-top:var(--space-1)}
+</style></head>
+<body>
+<a class="card" href="#"><div class="img" aria-hidden="true"><svg viewBox="0 0 72 72"><circle class="ring" cx="36" cy="36" r="26" stroke-width="6"/><circle class="ring" cx="36" cy="36" r="12" stroke-width="5"/></svg></div>
+<div><p class="pn">6205-2RS</p><p class="nm">Deep groove ball bearing</p><div class="dim">25 × 52 × 15 mm</div><div class="br">SKF, NSK, Koyo, Nachi</div></div></a>
+<a class="card" href="#"><div class="img" aria-hidden="true"><svg viewBox="0 0 72 72"><circle class="ring" cx="36" cy="36" r="26" stroke-width="10"/></svg></div>
+<div><p class="pn">TC 35×52×7</p><p class="nm">Oil seal, double lip, rubber O.D.</p><div class="dim">35 × 52 × 7 mm</div><div class="br">NOK, Corteco</div></div></a>
+</body></html>

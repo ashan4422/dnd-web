@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>D&amp;D Lanka home, Precision Light</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4E89}a:hover{color:#0B2A4A}
+input,select{font:400 16px/24px 'IBM Plex Sans',system-ui,sans-serif;min-height:44px;box-sizing:border-box;padding:8px 12px;border:1px solid #7D8B9A;border-radius:4px;color:#0E1A26;background:#FFFFFF;width:100%}
+a:focus-visible,input:focus-visible{outline:2px solid #1D4E89;outline-offset:2px}
+</style>
+</helmet>
+<div style="container-type: inline-size; background: #FFFFFF; color: #0E1A26; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; line-height: 26px">
+<dc-import name="SiteHeader" theme="light" prefix="Light" home="Main.dc.html" hint-size="100%,73px"></dc-import>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h1 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: clamp(34px, 4.4cqw, 56px); line-height: 1.07; letter-spacing: -0.02em; color: #0B2A4A">Bearings and seals for every machine in Sri Lanka</h1>
+<p style="margin: 0; max-width: 520px; color: #0E1A26">We import and stock bearings, oil seals, hydraulic seals, O-rings, belts and brake pads from the brands engineers ask for. Search by part number or by size, then collect from any of our five branches.</p>
+<dl style="margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 16px 40px">
+<div><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 28px; line-height: 34px; color: #0B2A4A">18,000+</dd><dt style="font-size: 14px; line-height: 20px; color: #5B6B7C">items in our range</dt></div>
+<div><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 28px; line-height: 34px; color: #0B2A4A">5</dd><dt style="font-size: 14px; line-height: 20px; color: #5B6B7C">branches island-wide</dt></div>
+<div><dd style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 28px; line-height: 34px; color: #0B2A4A">1990</dd><dt style="font-size: 14px; line-height: 20px; color: #5B6B7C">trading since</dt></div>
+</dl>
+</div>
+<form style="flex: 1 1 400px; min-width: 0; background: #F5F6F8; border: 1px solid #E6E9ED; border-radius: 4px; padding: 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 20px; line-height: 26px; color: #0B2A4A">Find your part</h2>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="pn" style="font-size: 13px; line-height: 16px; font-weight: 500">Part number</label>
+<input id="pn" type="text" value="6205-2RS" style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; color: #0B2A4A">
+</div>
+<div style="font-size: 14px; line-height: 20px; color: #5B6B7C">or search by size in millimetres</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="d1" style="font-size: 13px; line-height: 16px; font-weight: 500">Inner (d)</label><input id="d1" type="text" inputmode="decimal" placeholder="25"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="d2" style="font-size: 13px; line-height: 16px; font-weight: 500">Outer (D)</label><input id="d2" type="text" inputmode="decimal" placeholder="52"></div>
+<div style="display: flex; flex-direction: column; gap: 8px"><label for="d3" style="font-size: 13px; line-height: 16px; font-weight: 500">Width (B)</label><input id="d3" type="text" inputmode="decimal" placeholder="15"></div>
+</div>
+<a href="LightPart.dc.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 24px; border-radius: 4px; background: #C8102E; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none">Search parts</a>
+</form>
+</section>
+
+<section style="background: #F5F6F8; border-top: 1px solid #E6E9ED; border-bottom: 1px solid #E6E9ED">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 28px; line-height: 34px; letter-spacing: -0.01em; color: #0B2A4A">Products</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="9">
+<a href="LightCategory.dc.html" style="display: flex; flex-direction: column; gap: 4px; padding: 16px; background: #FFFFFF; border: 1px solid #E6E9ED; border-radius: 4px; text-decoration: none; color: #0E1A26">
+<span style="font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 20px; line-height: 26px; color: #0B2A4A">{{c.name}}</span>
+<span style="font-size: 14px; line-height: 20px">{{c.desc}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 14px; line-height: 20px; color: #5B6B7C">{{c.eg}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 40px 64px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 28px; line-height: 34px; letter-spacing: -0.01em; color: #0B2A4A">Brands we stock</h2>
+<p style="margin: 0; color: #0E1A26">Genuine parts from the manufacturers themselves.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{brands}}" as="b" hint-placeholder-count="9">
+<a href="#" style="padding: 8px 14px; border: 1px solid #7D8B9A; border-radius: 4px; font-weight: 600; font-size: 15px; line-height: 26px; color: #0B2A4A; text-decoration: none">{{b}}</a>
+</sc-for>
+</div>
+</div>
+<div style="flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 28px; line-height: 34px; letter-spacing: -0.01em; color: #0B2A4A">Branches</h2>
+<div style="border-top: 1px solid #E6E9ED">
+<sc-for list="{{branches}}" as="br" hint-placeholder-count="5">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid #E6E9ED">
+<a href="LightBranch.dc.html" style="flex: 0 0 140px; font-weight: 600; color: #0B2A4A">{{br.city}}</a>
+<span style="flex: 1 1 240px; min-width: 0; font-size: 14px; line-height: 20px">{{br.addr}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; line-height: 20px; color: #0B2A4A; white-space: nowrap">{{br.tel}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #F5F6F8; border-top: 1px solid #E6E9ED">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 28px; line-height: 34px; letter-spacing: -0.01em; color: #0B2A4A">Guides from the counter</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px">
+<sc-for list="{{guides}}" as="g" hint-placeholder-count="3">
+<a href="#" style="display: flex; flex-direction: column; gap: 8px; padding: 20px; background: #FFFFFF; border: 1px solid #E6E9ED; border-radius: 4px; text-decoration: none; color: #0E1A26">
+<span style="font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 20px; line-height: 26px; color: #0B2A4A">{{g.title}}</span>
+<span style="font-size: 14px; line-height: 20px">{{g.sum}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #0B2A4A; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 600; font-size: 28px; line-height: 34px; letter-spacing: -0.01em">Can't find the part?</h2>
+<p style="margin: 8px 0 0; color: #C9D3DE">Send us the number on the old part, or a photo. We will identify it and tell you which branch has it.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="LightPart.dc.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 4px; background: #C8102E; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none">Request a quote</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 24px; border-radius: 4px; border: 1px solid #FFFFFF; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none">WhatsApp us</a>
+</div>
+</div>
+</section>
+<dc-import name="SiteFooter" theme="light" hint-size="100%,320px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":2360}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+cats: [
+{ name: 'Bearings', desc: 'Ball, roller, taper and pillow block bearings', eg: '6205-2RS' },
+{ name: 'Oil seals', desc: 'Single and double lip, metal or rubber O.D.', eg: 'TC 35×52×7' },
+{ name: 'Hydraulic seals', desc: 'Rod, piston, wiper and backup rings', eg: 'UN 40×50×6' },
+{ name: 'Mechanical seals', desc: 'Water pump and process pump seals', eg: 'By shaft size' },
+{ name: 'Valve seals', desc: 'Valve stem seals for engines', eg: 'By engine model' },
+{ name: 'O-rings', desc: 'NBR, FKM and EPDM, metric and inch', eg: '20×3 NBR 70' },
+{ name: 'Brake pads', desc: 'For cars, vans and light trucks', eg: 'By vehicle model' },
+{ name: 'Belts', desc: 'V-belts and timing belts', eg: 'A-42 · 5PK1100' },
+{ name: 'Grease', desc: 'Automotive and industrial grease', eg: 'NLGI 2 lithium' }
+],
+brands: ['SKF', 'FAG', 'NSK', 'Koyo', 'Nachi', 'Asahi', 'NOK', 'Corteco', 'Nactec'],
+branches: [
+{ city: 'Colombo', addr: 'No. 281, Panchikawatte Road, Colombo 10', tel: '+94 11 475 8888' },
+{ city: 'Kandy', addr: '121 D.S. Senanayake Veediya, Kandy', tel: '+94 77 340 7052' },
+{ city: 'Kurunegala', addr: '[ADDRESS]', tel: '[PHONE]' },
+{ city: 'Negombo', addr: '342A Colombo Road, Negombo', tel: '+94 77 340 7054' },
+{ city: 'Anuradhapura', addr: '[ADDRESS]', tel: '[PHONE]' }
+],
+guides: [
+{ title: 'How to read a bearing number', sum: 'What 6205-2RS tells you about bore, series and seals.' },
+{ title: 'How to measure an oil seal', sum: 'Shaft, housing and width: three measurements, in that order.' },
+{ title: 'NBR, FKM or EPDM?', sum: 'Choosing an O-ring material for oil, heat or water.' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

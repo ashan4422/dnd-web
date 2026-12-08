@@ -10,6 +10,7 @@ rebuilt from scratch (the vendor's WordPress site is not being kept).
 | [CLAUDE.md](CLAUDE.md) | Standing working rules for Claude Code sessions |
 | [docs/BUILD_PLAN.md](docs/BUILD_PLAN.md) | Approved build plan |
 | [docs/DESIGN_RESEARCH.md](docs/DESIGN_RESEARCH.md) | Design awards, reference sites, colour, fonts |
+| [docs/DESIGN.md](docs/DESIGN.md) | Design concepts (Claude Design links) and the chosen direction |
 | [docs/TECH_RESEARCH.md](docs/TECH_RESEARCH.md) | Verified technical facts |
 | [docs/SITEMAP.md](docs/SITEMAP.md) | Site structure and URLs |
 | [docs/CONTENT_MODEL.md](docs/CONTENT_MODEL.md) | Admin-panel content model |

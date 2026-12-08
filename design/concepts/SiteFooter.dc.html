@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Site footer</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<footer style="background: {{t.bg}}; border-top: 4px solid {{t.edge}}; color: #FFFFFF; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 15px; line-height: 24px">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 24px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 64px">
+<div style="flex: 2 1 280px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.02em">D&amp;D Lanka</div>
+<p style="margin: 0; color: #C9D3DE; max-width: 380px">Dee &amp; Dee Lanka (Pvt) Ltd. Importers and distributors of bearings, oil seals and hydraulic seals since 1990.</p>
+</div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-weight: 600">Products</div>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Bearings</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Oil seals</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Hydraulic seals</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">O-rings</a>
+</div>
+<div style="flex: 1 1 160px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-weight: 600">Branches</div>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Colombo</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Kandy</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Kurunegala</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Negombo</a>
+<a href="#" style="color: #C9D3DE; text-decoration: none">Anuradhapura</a>
+</div>
+<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-weight: 600">Head office</div>
+<span style="color: #C9D3DE">No. 281, Panchikawatte Road, Colombo 10</span>
+<a href="tel:+94114758888" style="color: #FFFFFF; font-family: 'IBM Plex Mono', monospace; font-weight: 500; text-decoration: none">+94 11 475 8888</a>
+<span style="color: #C9D3DE">[ENQUIRY EMAIL]</span>
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 16px 24px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: #C9D3DE; font-size: 14px; line-height: 20px">
+<span>© 2026 Dee &amp; Dee Lanka (Pvt) Ltd</span>
+<a href="#" style="color: #C9D3DE">Privacy policy</a>
+</div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme":{"editor":"enum","options":["light","dark","heritage"],"default":"light"},"$preview":{"width":1360,"height":310}}'>
+class Component extends DCLogic {
+renderVals() {
+const T = {
+light: { bg: '#0B2A4A', edge: '#0B2A4A' },
+dark: { bg: '#071B30', edge: '#FBAA19' },
+heritage: { bg: '#0B2A4A', edge: '#C8102E' }
+};
+return { t: T[this.props.theme] ?? T.light };
+}
+}
+</script>
+</body>
+</html>

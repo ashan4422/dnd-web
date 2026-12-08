@@ -1,0 +1,59 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>D&amp;D Lanka</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600&family=IBM+Plex+Sans:wght@400&display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--white); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .navy { fill:var(--navy-900); }
+  .red { fill:var(--red-600); }
+  .tint { fill:var(--paper); }
+  .deep { fill:var(--ink); }
+  .race { fill:none; stroke:var(--on-navy); }
+  .ball { fill:var(--steel-300); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:76px; line-height:.95; font-weight:600; letter-spacing:-.02em; color:var(--navy-900); white-space:nowrap; }
+  .tag { margin:var(--space-2) 0 0 2px; font-size:14px; line-height:20px; color:var(--steel-600); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      navy-900 288×288 bled off top and bottom (the brand's main colour) · red-600 192×128 top right (the call-to-action colour) · paper 192×96 (relief tint) · ink 192×64 bleeding off the bottom right. About 50% of 960×288
+  arrangement one tall navy slab with three stacked satellites flush to its right, square corners, no gutters: a modular block like a parts bin label
+  pattern     a literal motif, the bearing: two races (rings) and ten balls drawn on the navy slab, chosen because bearings are the first thing D&D is known for; rings and discs come from circle radii in space-2 multiples
+  scales      block sides in space-16 and space-8 multiples (288 = 36 × space-2, 192 = 3 × space-16, 128, 96, 64); race radii 104 and 56 (space-2 multiples), ball radius space-4; corners square, as radius-sm is near zero
+-->
+<rect class="navy" x="0" y="0" width="288" height="288"/>
+<rect class="red" x="288" y="0" width="192" height="128"/>
+<rect class="tint" x="288" y="128" width="192" height="96"/>
+<rect class="deep" x="288" y="224" width="192" height="64"/>
+<circle class="race" cx="144" cy="144" r="104" stroke-width="16"/>
+<circle class="race" cx="144" cy="144" r="56" stroke-width="16"/>
+<circle class="ball" cx="224" cy="144" r="16"/>
+<circle class="ball" cx="208.7" cy="191" r="16"/>
+<circle class="ball" cx="168.7" cy="220.1" r="16"/>
+<circle class="ball" cx="119.3" cy="220.1" r="16"/>
+<circle class="ball" cx="79.3" cy="191" r="16"/>
+<circle class="ball" cx="64" cy="144" r="16"/>
+<circle class="ball" cx="79.3" cy="97" r="16"/>
+<circle class="ball" cx="119.3" cy="67.9" r="16"/>
+<circle class="ball" cx="168.7" cy="67.9" r="16"/>
+<circle class="ball" cx="208.7" cy="97" r="16"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">D&amp;D Lanka</h1>
+<p class="tag">Bearings and sealing technology for Sri Lanka.</p>
+</div>
+</div>
+</body>
+</html>

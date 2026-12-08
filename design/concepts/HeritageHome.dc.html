@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>D&amp;D Lanka home, Heritage Bold</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D4E89}a:hover{color:#0B2A4A}
+a:focus-visible{outline:2px solid #1D4E89;outline-offset:2px}
+</style>
+</helmet>
+<div style="container-type: inline-size; background: #F7F4EF; color: #0E1A26; font-family: 'IBM Plex Sans', system-ui, sans-serif; font-size: 16px; line-height: 26px">
+<dc-import name="SiteHeader" theme="heritage" prefix="Heritage" home="HeritageHome.dc.html" hint-size="100%,110px"></dc-import>
+
+<section style="display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 480px; min-width: 0; background: #C8102E; color: #FFFFFF; padding: 72px max(24px, 5cqw); box-sizing: border-box; display: flex; flex-direction: column; gap: 24px; justify-content: center">
+<h1 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: clamp(36px, 4.6cqw, 64px); line-height: 1.03; letter-spacing: -0.025em">Sri Lanka's bearing and seal specialists since 1990</h1>
+<p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 28px">Walk into any of our five branches with the old part or its number. We will match it from more than 18,000 items.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="HeritageBranch.dc.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 4px; background: #FFFFFF; color: #0B2A4A; font-weight: 600; font-size: 16px; text-decoration: none">Find your nearest branch</a>
+<a href="HeritageCategory.dc.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 4px; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none">Browse products</a>
+</div>
+</div>
+<div role="img" aria-label="Placeholder for a photo of the Colombo counter and team" style="flex: 1 1 400px; min-width: 0; min-height: 420px; background: #0B2A4A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; font-size: 15px; line-height: 22px">Photo: the Colombo counter and team</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: clamp(28px, 3cqw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #0B2A4A">Visit your nearest branch</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 16px">
+<sc-for list="{{branches}}" as="br" hint-placeholder-count="5">
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 20px; background: #FFFFFF; border-top: 6px solid #0B2A4A; border-radius: 4px">
+<a href="HeritageBranch.dc.html" style="font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: 24px; line-height: 30px; color: #0B2A4A; text-decoration: none">{{br.city}}</a>
+<span style="font-size: 14px; line-height: 20px; min-height: 40px">{{br.addr}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 15px; line-height: 20px; color: #0B2A4A">{{br.tel}}</span>
+<a href="#" style="margin-top: 4px; display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 4px; background: #C8102E; color: #FFFFFF; font-weight: 600; font-size: 15px; text-decoration: none">WhatsApp</a>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section style="background: #0B2A4A; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: clamp(28px, 3cqw, 40px); line-height: 1.1; letter-spacing: -0.02em">What we stock</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+<sc-for list="{{cats}}" as="c" hint-placeholder-count="9">
+<a href="HeritageCategory.dc.html" style="display: flex; flex-direction: column; gap: 4px; padding: 20px; border: 1px solid #9FB3C8; border-radius: 4px; text-decoration: none; color: #FFFFFF">
+<span style="font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: 22px; line-height: 28px">{{c.name}}</span>
+<span style="font-size: 14px; line-height: 20px; color: #C9D3DE">{{c.desc}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: center">
+<div role="img" aria-label="Placeholder for a photo of the warehouse shelves" style="flex: 1 1 360px; min-width: 0; min-height: 320px; background: #E6E9ED; border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; font-size: 15px; line-height: 22px">Photo: warehouse shelves</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: clamp(28px, 3cqw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #0B2A4A">Built on trust since 1990</h2>
+<p style="margin: 0">Dee &amp; Dee Lanka began in 1990 as a sole trading business and became a limited company in 2005. We have grown by giving each customer the best-fit part from a wide stock, and by standing behind the brands we sell.</p>
+<div style="font-size: 14px; line-height: 20px; color: #5B6B7C">Brands we stock</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{brands}}" as="b" hint-placeholder-count="9">
+<a href="#" style="padding: 6px 14px; border-radius: 4px; background: #FFFFFF; border: 1px solid #7D8B9A; font-weight: 600; font-size: 15px; line-height: 26px; color: #0B2A4A; text-decoration: none">{{b}}</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: clamp(28px, 3cqw, 40px); line-height: 1.1; letter-spacing: -0.02em; color: #0B2A4A">Guides from the counter</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px">
+<sc-for list="{{guides}}" as="g" hint-placeholder-count="3">
+<a href="#" style="display: flex; flex-direction: column; gap: 8px; padding: 20px; background: #F7F4EF; border-radius: 4px; text-decoration: none; color: #0E1A26">
+<span style="font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: 20px; line-height: 26px; color: #0B2A4A">{{g.title}}</span>
+<span style="font-size: 14px; line-height: 20px">{{g.sum}}</span>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #C8102E; color: #FFFFFF">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 style="margin: 0; font-family: Archivo, Arial, sans-serif; font-weight: 700; font-size: clamp(28px, 3cqw, 40px); line-height: 1.1; letter-spacing: -0.02em">Can't find the part?</h2>
+<p style="margin: 12px 0 0">Send us the number on the old part, or a photo. We will identify it and tell you which branch has it.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="HeritagePart.dc.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 4px; background: #FFFFFF; color: #0B2A4A; font-weight: 600; font-size: 16px; text-decoration: none">Request a quote</a>
+<a href="#" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 4px; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 600; font-size: 16px; text-decoration: none">WhatsApp us</a>
+</div>
+</div>
+</section>
+<dc-import name="SiteFooter" theme="heritage" hint-size="100%,320px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1360,"height":2900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+cats: [
+{ name: 'Bearings', desc: 'Ball, roller, taper and pillow block bearings' },
+{ name: 'Oil seals', desc: 'Single and double lip, metal or rubber O.D.' },
+{ name: 'Hydraulic seals', desc: 'Rod, piston, wiper and backup rings' },
+{ name: 'Mechanical seals', desc: 'Water pump and process pump seals' },
+{ name: 'Valve seals', desc: 'Valve stem seals for engines' },
+{ name: 'O-rings', desc: 'NBR, FKM and EPDM, metric and inch' },
+{ name: 'Brake pads', desc: 'For cars, vans and light trucks' },
+{ name: 'Belts', desc: 'V-belts and timing belts' },
+{ name: 'Grease', desc: 'Automotive and industrial grease' }
+],
+brands: ['SKF', 'FAG', 'NSK', 'Koyo', 'Nachi', 'Asahi', 'NOK', 'Corteco', 'Nactec'],
+branches: [
+{ city: 'Colombo', addr: 'No. 281, Panchikawatte Road, Colombo 10', tel: '+94 11 475 8888' },
+{ city: 'Kandy', addr: '121 D.S. Senanayake Veediya, Kandy', tel: '+94 77 340 7052' },
+{ city: 'Kurunegala', addr: '[ADDRESS]', tel: '[PHONE]' },
+{ city: 'Negombo', addr: '342A Colombo Road, Negombo', tel: '+94 77 340 7054' },
+{ city: 'Anuradhapura', addr: '[ADDRESS]', tel: '[PHONE]' }
+],
+guides: [
+{ title: 'How to read a bearing number', sum: 'What 6205-2RS tells you about bore, series and seals.' },
+{ title: 'How to measure an oil seal', sum: 'Shaft, housing and width: three measurements, in that order.' },
+{ title: 'NBR, FKM or EPDM?', sum: 'Choosing an O-ring material for oil, heat or water.' }
+]
+};
+}
+}
+</script>
+</body>
+</html>
